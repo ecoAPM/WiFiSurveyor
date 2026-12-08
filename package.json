@@ -42,7 +42,7 @@
 		"@types/delaunator": "5.1.0",
 		"@types/jsdom": "30.0.0",
 		"@types/node": "26.6.11",
-		"@vitejs/plugin-vue": "6.0.11",
+		"@vitejs/plugin-vue": "6.1.1",
 		"@vue/compiler-dom": "3.5.47",
 		"@vue/test-utils": "2.6.0",
 		"buffer": "6.0.3",
