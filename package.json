@@ -36,7 +36,7 @@
 	"devDependencies": {
 		"@eslint/js": "10.0.1",
 		"@fontsource/noto-sans": "6.0.1",
-		"@fontsource/roboto": "6.0.0",
+		"@fontsource/roboto": "6.0.1",
 		"@microsoft/signalr": "11.0.0",
 		"@stylistic/eslint-plugin": "6.1.1",
 		"@types/delaunator": "5.1.0",

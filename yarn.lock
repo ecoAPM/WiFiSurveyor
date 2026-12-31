@@ -108,10 +108,10 @@
   resolved "https://registry.yarnpkg.com/@fontsource/noto-sans/-/noto-sans-6.0.1.tgz#321d422677f442575b12c02ee3dc8351e490c3a0"
   integrity sha512-MuMud34YR/x0j3q3Dq33wpXWpaVkulRICl+RhvGflNs+y8s9+g84YOndv9Tigjwm9LhbqEbjGeJB2d6Ky8++uQ==
 
-"@fontsource/roboto@6.0.0":
-  version "6.0.0"
-  resolved "https://registry.yarnpkg.com/@fontsource/roboto/-/roboto-6.0.0.tgz#48c096e350bb12d139c7887aec4d1aa6bb2f54b1"
-  integrity sha512-uqV0HuNQAONFeDFZ/cxkoT4pC0ftETpTV9E5Gj2djuFqQFW+DCrIxpokx7z/vSMu9s5FubN2UOpFiVocUD/QhQ==
+"@fontsource/roboto@6.0.1":
+  version "6.0.1"
+  resolved "https://registry.yarnpkg.com/@fontsource/roboto/-/roboto-6.0.1.tgz#248aa0e3e6c87bc90381b540d0ab96cbbc53f05a"
+  integrity sha512-vdcvuq21Y9QqxGDDIbS/vMvTO/XtuaTmDawxeHVno6xX2gTKclNu6JFJZchD+PIgaja1Gh+LUezJVy9A0xLAZA==
 
 "@humanfs/core@^0.19.2":
   version "0.19.2"
