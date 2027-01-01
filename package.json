@@ -38,7 +38,7 @@
 		"@fontsource/noto-sans": "6.0.1",
 		"@fontsource/roboto": "6.0.1",
 		"@microsoft/signalr": "11.0.0",
-		"@stylistic/eslint-plugin": "6.1.1",
+		"@stylistic/eslint-plugin": "6.1.2",
 		"@types/delaunator": "5.1.0",
 		"@types/jsdom": "30.0.0",
 		"@types/node": "26.6.12",

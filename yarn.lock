@@ -275,10 +275,10 @@
   resolved "https://registry.yarnpkg.com/@rolldown/pluginutils/-/pluginutils-1.1.2.tgz#938f93995261db0ba95104e81a6e3524b6eb5697"
   integrity sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA==
 
-"@stylistic/eslint-plugin@6.1.1":
-  version "6.1.1"
-  resolved "https://registry.yarnpkg.com/@stylistic/eslint-plugin/-/eslint-plugin-6.1.1.tgz#4eb597c0725030686e99f39222d58a9ecc582f0e"
-  integrity sha512-PAMvigVKqKJyZs1swJiQzp4dQ9AmsUTdx79VnQ3MSymN6fuyVEeV1nCTy0pvCW5TZJ/5YZdmnrHxT5y/Wvba2A==
+"@stylistic/eslint-plugin@6.1.2":
+  version "6.1.2"
+  resolved "https://registry.yarnpkg.com/@stylistic/eslint-plugin/-/eslint-plugin-6.1.2.tgz#8cfc003d5d5c1a442cc741ed9d595d7f70d2d477"
+  integrity sha512-U3zYQc9E3MrVRhL9sl8xzR7qpde3qE6aD6kEPrIQy8nDtuLNUbZCyAqs3/I8RZkES4b91UCU+WPFUvJ5Zdr93A==
   dependencies:
     "@typescript-eslint/types" "^8.74.0"
     "@typescript-eslint/visitor-keys" "^8.74.0"
